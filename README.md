@@ -12,6 +12,7 @@ A collection of small Python exercises exploring LLM applications with Groq chat
 - Day 7: a ReAct-style loop with a product lookup and calculator tool.
 - Day 8: a multi-step chain that extracts and compares skills.
 - Day 9: streamed model output.
+- RAG Day 11: retrieval-based answers using a small knowledge base and Groq.
 
 Each day is a separate uv project with its own pyproject.toml and lockfile.
 
